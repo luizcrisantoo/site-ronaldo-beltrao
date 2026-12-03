@@ -1,0 +1,9 @@
+/* Paleta cobre da logo do consultório */
+:root {
+  --brand: #a85d3a; --brand-strong: #8d4e30; --brand-deep: #6d3c25; --gold: #f8e7dc; --accent: #e0a57f; --wine: #2f1a10; --wine-deep: #20110a;
+  --bg-1: #fdfaf8; --bg-2: #f9f0ea; --bg-3: #f0e0d6; --bg-4: #8d4e30; --bg-5: #743f27; --bg-6: #6d3c25; --bg-7: #4a2818;
+  --text: #2c221d; --text-muted: #62544d; --text-on-dark: #fbf8f6; --text-on-dark-muted: #efdbcf; --line: #f2e7e0;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
