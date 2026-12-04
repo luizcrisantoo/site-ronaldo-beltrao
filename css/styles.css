@@ -307,6 +307,6 @@ button.wa-float { cursor: pointer; }
 .eyebrow { color: #8d4e30; }
 .about .eyebrow, .faq .eyebrow, .location .eyebrow { color: var(--gold); }
 
-.brand__logo { height: 44px; width: auto; display: block; }
+.brand img.brand__logo { height: 44px; width: auto; display: block; flex-shrink: 0; }
 .hero__badge img.brand__logo { width: auto; height: 34px; }
 .footer__brand img.brand__logo { width: auto; height: 42px; }
